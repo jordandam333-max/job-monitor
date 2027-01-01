@@ -1,10 +1,10 @@
 {
-  "last_run": "2027-01-01T18:00:50.868134Z",
+  "last_run": "2027-01-01T23:58:58.666366Z",
   "sites": [
     {
       "name": "Rubix ME - Metering",
       "url": "https://rubixme.co.uk/jobs/page/1/?s&job_industry=metering&town&lat&lng&radius",
-      "checked_at": "2027-01-01T18:00:50.868134Z",
+      "checked_at": "2027-01-01T23:58:58.666366Z",
       "status": "ok",
       "jobs": [
         {
